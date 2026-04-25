@@ -1,0 +1,16 @@
+[package]
+name = "bgtasks-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+lambda_http = "1.0.0"
+tokio = { version = "1", features = ["macros"] }
+serde = { version = "1.0.228" }
+serde_json = { version = "1.0.145" }
+aws-config = { version = "1.8.11", features = ["behavior-version-latest"] }
+aws-sdk-dynamodb = { version = "1.100.0" }
+aws-sdk-sns = { version = "1.91.0" }
+regex = { version = "1.12.2" }
+aws-smithy-runtime-api = "1.9.2"
+chrono = { version = "0.4.42", features = ["serde"] }
